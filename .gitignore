@@ -1,0 +1,14 @@
+# Virtual environment
+chatbot-env/
+
+# Database files
+db.sqlite3
+db.sqlite3-shm
+db.sqlite3-wal
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS metadata
+.DS_Store
